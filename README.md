@@ -2,7 +2,6 @@
 
 This project is a simple **biodata webpage** created using **only HTML**.
 It is designed for beginners who want to understand the basic structure of an HTML document and how to display personal information in a structured format.
-
 ## 📄 Project Overview
 
 The page contains typical biodata details such as:
